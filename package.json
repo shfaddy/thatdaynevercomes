@@ -1,0 +1,30 @@
+{
+  "name": "@shfaddy/thatdaynevercomes",
+  "version": "1.0.0",
+  "description": "Shaikh Faddy's Song: That Day Never Comes",
+  "keywords": [
+    "shfaddy",
+    "shaikhfaddy",
+    "16-TET",
+    "eastern",
+    "music",
+    "song",
+    "songs"
+  ],
+  "homepage": "https://github.com/shfaddy/thatdaynevercomes#readme",
+  "bugs": {
+    "url": "https://github.com/shfaddy/thatdaynevercomes/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shfaddy/thatdaynevercomes.git"
+  },
+  "license": "Unlicense",
+  "author": "Shaikh Faddy <shfaddy@gmail.com> (https://github.com/shfaddy#README)",
+  "type": "module",
+  "main": "server.js",
+  "exports": {
+    ".": "./server.js",
+    "./*": "./*.js"
+  }
+}
